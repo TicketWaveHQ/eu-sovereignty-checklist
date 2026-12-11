@@ -87,7 +87,7 @@ This repo is what I codify around those three forces.
 
 ## Used in production
 
-The methodology behind the sovereignty posture of the TicketWave HQ estate: [ticketwavehq.com](https://ticketwavehq.com), whose public [data-processors register](https://ticketwavehq.com/data-processors) reflects it, and the brand sites [veryseoly.com](https://veryseoly.com), [jortech.co.uk](https://www.jortech.co.uk) and [dacros.com](https://dacros.com).
+The methodology behind the sovereignty posture of the TicketWave HQ estate: [ticketwavehq.com](https://ticketwavehq.com), whose public [data-processors register](https://ticketwavehq.com/data-processors) reflects it, and the brand sites [dacros.com](https://dacros.com) (formerly veryseoly.com) and [jortech.co.uk](https://www.jortech.co.uk).
 
 ---
 
@@ -296,7 +296,7 @@ edited. Common adjustments:
 
 Maintained by **Jordan Gilbert** ([@eu-jordangilbert](https://github.com/eu-jordangilbert)),
 the engineer who codified this checklist while running it quarterly on
-production UK SaaS stacks. More at [veryseoly.com/jordan](https://veryseoly.com/jordan).
+production UK SaaS stacks. More at [dacros.com/jordan](https://dacros.com/jordan).
 Published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)).
 
 Tag [@eu-jordangilbert](https://github.com/eu-jordangilbert) on PRs and issues for review.
