@@ -297,7 +297,7 @@ edited. Common adjustments:
 Maintained by **Jordan Gilbert** ([@eu-jordangilbert](https://github.com/eu-jordangilbert)),
 the engineer who codified this checklist while running it quarterly on
 production UK SaaS stacks. More at [dacros.com/jordan](https://dacros.com/jordan).
-Published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)).
+Published by [TicketWave HQ Ltd](https://dacros.com/about) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)).
 
 Tag [@eu-jordangilbert](https://github.com/eu-jordangilbert) on PRs and issues for review.
 For security issues, see [`SECURITY.md`](SECURITY.md). For contribution
